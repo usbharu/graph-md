@@ -193,7 +193,7 @@ importers:
         version: 6.4.8(rollup@4.62.4)(yaml@2.9.0)
       cytoscape:
         specifier: ^3.33.1
-        version: 3.35.0
+        version: 3.35.1
       markdown-it:
         specifier: ^15.0.0
         version: 15.0.3
@@ -1326,8 +1326,8 @@ packages:
   csstype@3.2.3:
     resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
 
-  cytoscape@3.35.0:
-    resolution: {integrity: sha512-sMvBIXiGMnhkCaWz2R06FwF/27MNlS+Tqvi17foO9UhnUg3XGZccKjxsvEqQFAQYMSSZmN5SxYzUYlQ0DOJJ3g==}
+  cytoscape@3.35.1:
+    resolution: {integrity: sha512-Eq7vF+RzjDVmUrfm/FpgVHHhnHKEjHLhbLlvbLfsUnDYgQHZ3WoQzMUWPz5F5OCDSBmoobMmL5xGqvrPOmzcAg==}
     engines: {node: '>=0.10'}
 
   debug@4.4.3:
@@ -3408,7 +3408,7 @@ snapshots:
 
   csstype@3.2.3: {}
 
-  cytoscape@3.35.0: {}
+  cytoscape@3.35.1: {}
 
   debug@4.4.3:
     dependencies:
